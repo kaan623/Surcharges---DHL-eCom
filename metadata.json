@@ -1,0 +1,5 @@
+{
+  "name": "DHL Surcharge Explorer",
+  "description": "An interactive fee and surcharge explorer for DHL eCommerce services, featuring a detailed fee catalog and service applicability matrix with CSV export capabilities.",
+  "requestFramePermissions": []
+}
